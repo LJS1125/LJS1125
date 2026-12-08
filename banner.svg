@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="이진서, AI 서비스 개발자. 2018 삼성SDI 설비 정비, 2023 현대자동차 의장 조립, 2026 SKALA, 지금 AI 서비스 개발">
+  <style>
+    .bg{fill:#F2F4F5}
+    .name{font:600 40px "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#17202B;letter-spacing:-0.5px}
+    .role{font:500 18px "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#4E5A66}
+    .yr{font:400 13px "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#7A8590}
+    .st{font:500 15px "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;fill:#17202B}
+    .track{stroke:#D6DCE1;stroke-width:2}
+    .line{stroke:#17202B;stroke-width:2;stroke-dasharray:640;stroke-dashoffset:640;animation:draw 2.4s .4s cubic-bezier(.4,0,.2,1) forwards}
+    .dot{fill:#F2F4F5;stroke:#7A8590;stroke-width:2;opacity:0;animation:on .4s forwards}
+    .lbl{opacity:0;animation:on .4s forwards}
+    .now{fill:#E0A100;stroke:#E0A100}
+    .ring{fill:none;stroke:#E0A100;stroke-width:2;opacity:0;animation:ring 2s 3s ease-out infinite}
+    .d1{animation-delay:.4s}.d2{animation-delay:1s}.d3{animation-delay:1.6s}.d4{animation-delay:2.3s}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes on{to{opacity:1}}
+    @keyframes ring{0%{opacity:.8;r:8}100%{opacity:0;r:20}}
+  </style>
+  <rect class="bg" width="960" height="240" rx="8"/>
+  <text class="name" x="56" y="92">이진서</text>
+  <text class="role" x="56" y="124">설비가 왜 멈췄는지 찾던 사람이, 이제는 AI가 언제 멈춰야 하는지를 설계합니다.</text>
+
+  <line class="track" x1="64" y1="178" x2="704" y2="178"/>
+  <line class="line" x1="64" y1="178" x2="704" y2="178"/>
+
+  <circle class="dot d1" cx="64" cy="178" r="7"/>
+  <g class="lbl d1"><text class="yr" x="84" y="168">2018</text><text class="st" x="84" y="204">삼성SDI 설비 정비</text></g>
+
+  <circle class="dot d2" cx="277" cy="178" r="7"/>
+  <g class="lbl d2"><text class="yr" x="297" y="168">2023</text><text class="st" x="297" y="204">현대자동차 의장 조립</text></g>
+
+  <circle class="dot d3" cx="490" cy="178" r="7"/>
+  <g class="lbl d3"><text class="yr" x="510" y="168">2026</text><text class="st" x="510" y="204">SKALA 4기</text></g>
+
+  <circle class="ring" cx="704" cy="178" r="8"/>
+  <circle class="dot now d4" cx="704" cy="178" r="7"/>
+  <g class="lbl d4"><text class="yr" x="724" y="168">지금</text><text class="st" x="724" y="204">AI 서비스 개발</text></g>
+</svg>
